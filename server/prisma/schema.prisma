@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Listing {
+  id          Int      @id @default(autoincrement())
+  title       String
+  description String
+  price       Float
+  region      String
+  location    String   // More specific, e.g., "Westlands"
+  available   Boolean  @default(true)
+  imageUrl    String?
+  source      String?  // For aggregated listings
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  bedrooms    Int?
+  bathrooms   Int?
+  sqft        Int?
+}

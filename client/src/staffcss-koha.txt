@@ -1,0 +1,334 @@
+/* ===== KPC Branding for Koha Staff Interface ===== */
+
+/* Primary buttons, navigation bars, and active tabs */
+.btn-primary,
+.navbar-inverse,
+.navbar-default,
+.nav-tabs>li.active>a,
+.nav-tabs>li.active>a:focus,
+.nav-tabs>li.active>a:hover {
+    background-color: #C8102E !important;
+    /* KPC Red */
+    border-color: #A30E26 !important;
+    color: #FFFFFF !important;
+}
+
+/* Hover effect for buttons */
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #A30E26 !important;
+    border-color: #7F0B1E !important;
+}
+
+/* Links and hover states */
+a,
+a:hover,
+a:focus {
+    color: #C8102E !important;
+    /* Red links */
+}
+
+/* Panel headings and breadcrumb styling */
+.breadcrumb,
+.panel-heading {
+    background-color: #FDB913 !important;
+    /* Gold accent */
+    color: #000000 !important;
+    /* Black text */
+}
+
+/* Navbar text and links */
+.navbar a,
+.navbar-brand {
+    color: #FFFFFF !important;
+}
+
+/* Table header styling */
+.table>thead>tr>th {
+    background-color: #C8102E !important;
+    color: #FFFFFF !important;
+}
+
+/* Sidebar or secondary navs */
+.nav>li>a:hover,
+.nav>li>a:focus {
+    background-color: #FDB913 !important;
+    color: #000000 !important;
+}
+
+/* ===== ADDITIONAL STYLES FOR COMPLETE BRANDING ===== */
+
+/* Main header background */
+.navbar-inverse {
+    background-image: linear-gradient(to bottom, #C8102E 0%, #A30E26 100%) !important;
+}
+
+/* Secondary buttons */
+.btn-default,
+.btn-info {
+    background-color: #F0F0F0 !important;
+    border-color: #CCCCCC !important;
+    color: #C8102E !important;
+}
+
+.btn-default:hover,
+.btn-info:hover {
+    background-color: #FDB913 !important;
+    border-color: #E5A711 !important;
+    color: #000000 !important;
+}
+
+/* Success/danger/warning buttons */
+.btn-success {
+    background-color: #070707 !important;
+    border-color: #0a0a0a !important;
+}
+
+.btn-danger {
+    background-color: #C8102E !important;
+    border-color: #A30E26 !important;
+}
+
+.btn-warning {
+    background-color: #FDB913 !important;
+    border-color: #E5A711 !important;
+    color: #000000 !important;
+}
+
+/* Pagination active states */
+.pagination>.active>a,
+.pagination>.active>a:focus,
+.pagination>.active>a:hover,
+.pagination>.active>span,
+.pagination>.active>span:focus,
+.pagination>.active>span:hover {
+    background-color: #C8102E !important;
+    border-color: #A30E26 !important;
+}
+
+/* Dropdown menu styling */
+.dropdown-menu>li>a:focus,
+.dropdown-menu>li>a:hover {
+    background-color: #FDB913 !important;
+    color: #000000 !important;
+}
+
+/* List group active items */
+.list-group-item.active,
+.list-group-item.active:focus,
+.list-group-item.active:hover {
+    background-color: #C8102E !important;
+    border-color: #A30E26 !important;
+}
+
+/* Search boxes and form focus states */
+.form-control:focus {
+    border-color: #FDB913 !important;
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(253, 185, 19, 0.6) !important;
+}
+
+/* Main content headers */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #C8102E !important;
+}
+
+/* Alert boxes customization */
+.alert-info {
+    background-color: #d9edf7 !important;
+    border-color: #bce8f1 !important;
+    color: #31708f !important;
+}
+
+.alert-warning {
+    background-color: #fcf8e3 !important;
+    border-color: #faebcc !important;
+    color: #8a6d3b !important;
+}
+
+.alert-success {
+    background-color: #dff0d8 !important;
+    border-color: #d6e9c6 !important;
+    color: #090909 !important;
+}
+
+.alert-danger {
+    background-color: #f2dede !important;
+    border-color: #ebccd1 !important;
+    color: #a94442 !important;
+}
+
+/* Main navigation active states */
+.navbar .nav>.active>a,
+.navbar .nav>.active>a:hover,
+.navbar .nav>.active>a:focus {
+    background-color: #FDB913 !important;
+    color: #000000 !important;
+}
+
+/* Footer styling (if visible) */
+#footer {
+    background-color: #C8102E !important;
+    color: #FFFFFF !important;
+    border-top: 3px solid #FDB913 !important;
+}
+
+/* Calendar/datepicker styling */
+.ui-datepicker .ui-datepicker-header {
+    background-color: #C8102E !important;
+    color: #FFFFFF !important;
+}
+
+.ui-datepicker .ui-datepicker-calendar .ui-state-active {
+    background-color: #FDB913 !important;
+    color: #000000 !important;
+}
+
+/* Progress bars */
+.progress-bar {
+    background-color: #C8102E !important;
+}
+
+/* Badges and labels */
+.label-primary,
+.badge-primary {
+    background-color: #C8102E !important;
+}
+
+.label-warning,
+.badge-warning {
+    background-color: #FDB913 !important;
+    color: #000000 !important;
+}
+
+/* Tab content borders */
+.tab-content {
+    border-left: 1px solid #FDB913 !important;
+    border-right: 1px solid #FDB913 !important;
+    border-bottom: 1px solid #FDB913 !important;
+}
+
+/* Modal headers */
+.modal-header {
+    background-color: #C8102E !important;
+    color: #FFFFFF !important;
+    border-bottom: 3px solid #FDB913 !important;
+}
+
+/* Zebra striping for tables with KPC colors */
+.table-striped>tbody>tr:nth-of-type(odd) {
+    background-color: rgba(253, 185, 19, 0.1) !important;
+    /* Light gold tint */
+}
+
+/* Focus indicators for accessibility */
+a:focus,
+button:focus,
+.btn:focus {
+    outline: 2px solid #FDB913 !important;
+    outline-offset: 2px !important;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar-thumb {
+    background-color: #C8102E !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #A30E26 !important;
+}
+
+/* Login page specific styling */
+#login .panel-heading {
+    background-color: #C8102E !important;
+    color: #FFFFFF !important;
+}
+
+#login .btn-primary {
+    background-color: #C8102E !important;
+    border-color: #A30E26 !important;
+}
+
+#header_search .form-title {
+
+    background-color: #C8102E !important;
+}
+
+#header_search {
+    background-color: #C8102E !important;
+}
+
+#login .btn-primary:hover {
+    background-color: #A30E26 !important;
+}
+
+#header_search ul {
+    background-color: #C8102E !important;
+
+}
+
+button[type=submit] {
+    background-color: black !important;
+}
+
+#header_search .nav-tabs>li>a {
+    background-color: transparent !important;
+    /* Transparent background */
+    border: 2px solid transparent !important;
+    /* Remove visible green border */
+    border-radius: 0;
+    color: #ffffff !important;
+    /* White text */
+}
+
+#logo.navbar-brand img {
+    visibility: hidden;
+}
+
+#logo.navbar-brand {
+    background-image: url('https://www.kpc.co.ke/wp-content/uploads/2020/12/new-logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 150px;
+    /* Adjust based on your logo size */
+    height: 40px;
+    /* Adjust based on your logo size */
+}
+
+/* ===== KPC DASHBOARD BIG LINKS – BLACK HOVER + RED ICONS ===== */
+
+.biglinks-list a {
+    background-color: #ffffff !important;
+    /* Normal background */
+    color: #C8102E !important;
+    /* Red text */
+    border-left: 4px solid transparent;
+    transition: all 0.2s ease-in-out;
+}
+
+.biglinks-list a:hover,
+.biglinks-list a:focus {
+    background-color: #000000 !important;
+    /* Black hover */
+    color: #ffffff !important;
+    /* White text */
+    border-left: 4px solid #FDB913 !important;
+    /* Gold accent */
+}
+
+/* Icons should be RED on hover */
+.biglinks-list a:hover i,
+.biglinks-list a:focus i {
+    color: #C8102E !important;
+    /* KPC Red */
+}
+
+/* Optional: add shadow for hover effect */
+.biglinks-list a:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
